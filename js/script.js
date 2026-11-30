@@ -1,10 +1,10 @@
 let headding = document.getElementById("heading");
 // console.log(headding)
-headding.innerText="Hello JS"
-headding.style.background="red"
-headding.style.fontSize="56px"
-headding.style.textAlign="center"
-headding.style.color ="white"
+headding.innerText = "Hello JS"
+headding.style.background = "red"
+headding.style.fontSize = "56px"
+headding.style.textAlign = "center"
+headding.style.color = "white"
 
 
 
@@ -23,31 +23,52 @@ headding.style.color ="white"
 // console.log(className);
 // for(let i of className){
 //     console.log(i);
-    
+
 // }
 
 
-let button = document.getElementById("btn");
+// let button = document.getElementById("btn");
 
-button.addEventListener("click",()=>{
-    headding.innerHTML="<i>Java Script is a High Label Programing Language</i>"
-    headding.style.background ="blue"
-    
-})
+// button.addEventListener("click",()=>{
+//     headding.innerHTML="<i>Java Script is a High Label Programing Language</i>"
+//     headding.style.background ="blue"
+
+// })
 
 
 let result = document.getElementById("result");
-result.addEventListener("click",()=>{
-let a =(document.getElementById("inpurOne"));
-let b =(document.getElementById("inputTwho"));
+result.addEventListener("click", () => {
+    let a = (Number(document.getElementById("inpurOne").value))
+    let b = (Number(document.getElementById("inputTwho").value));
 
-console.log(Number(a+b))
+    console.log(a + b);
 
 })
 
+let subtraction = document.getElementById("sub");
+subtraction.addEventListener("click", () => {
+    let a = (Number(document.getElementById("inpurOne").value))
+    let b = (Number(document.getElementById("inputTwho").value));
+    console.log(a - b);
+})
+let multiplication = document.getElementById("multi");
+multiplication.addEventListener("click", () => {
+    let a = (Number(document.getElementById("inpurOne").value))
+    let b = (Number(document.getElementById("inputTwho").value));
+    console.log(a * b);
+})
+let division = document.getElementById("div");
+division.addEventListener("click", () => {
+    let a = (Number(document.getElementById("inpurOne").value))
+    let b = (Number(document.getElementById("inputTwho").value));
+    console.log(a / b);
+})
 
 
-   
+// let resultbox = document.getElementsByClassName("box")
+
+
+
 
 
 

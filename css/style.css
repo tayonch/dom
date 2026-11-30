@@ -1,3 +1,24 @@
-h1{
+input{
+    width: 30%;
+    height: 20%;
+    margin-top: 30px;
   
+    text-align: center;
+    
+}
+#inputTwho{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+.calculate{
+    text-align: center;
+    border-radius: 10px;
+}
+
+.box{
+    height: 50px;
+    width: 200px;
+    border: 1px solid black;
+border-radius: 10px; 
+margin: 0 auto;
 }
