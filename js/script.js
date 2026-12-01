@@ -150,9 +150,16 @@ console.log((ageOf>=18)?"this man is a minor":"this man is a adult")
  }
 
  let i = 1;
- while( i<=19){
+ while( i<19){
     i+=2;
     console.log(i)
  }
 
- 
+ for(let i = 10; i>=1;i--){
+    console.log(i)
+ }
+ sum = 0;
+ for(let i = 1;i<=100;i++){
+    sum+=i;
+    
+ }console.log(sum)
