@@ -27,13 +27,13 @@ headding.style.color = "white"
 // }
 
 
-// let button = document.getElementById("btn");
+let button = document.getElementById("btn");
 
-// button.addEventListener("click",()=>{
-//     headding.innerHTML="<i>Java Script is a High Label Programing Language</i>"
-//     headding.style.background ="blue"
+button.addEventListener("click",()=>{
+    headding.innerHTML="<i>Java Script is a High Label Programing Language</i>"
+    headding.style.background ="blue"
 
-// })
+})
 
 
 let result = document.getElementById("result");
@@ -72,8 +72,87 @@ division.addEventListener("click", () => {
 
 
 
+// conditional     
+
+
+// 2 
+const age = 23;
+if(age>=18){
+    console.log("voter can eligiable");
+}else{
+    console.log("voter is not eligiable")
+}
+
+const Number = 30;
+if(Number%2){
+    console.log("this number is a odd");
+}
+else{
+    console.log("this number even number")
+}
+
+let a = 20 ;
+let b = 290;
+if(a<b && b>a){
+    console.log("b number is big number")
+}else{
+    console.log("a number is big number")
+}
+
+
+var e = 20;
+var d = 30;
+var c =  40
+if(e>c && e>d){
+    console.log("e is a big number")
+}else if(c>e && c>d){
+    console.log("c is a big number")
+
+}else{
+    console.log("d is a big number")
+}
+
+let ageOf = 39;
+console.log((ageOf>=18)?"this man is a minor":"this man is a adult")
+
+
+// let year = 2026;
+// if(year %4===0 ){
+//     console.log("2026 is a leap year")
+// }else{
+//     console.loig("2026 is not leap year")
+// }
+
+ let score  = 55;
+ if(score>=80 && score>=100){
+    console.log("A +")
+ }else if(score>=79 && score>=60){
+    console.log("b")
+ }else if(score>=59 && score>=50){
+    console.log("c")
+ }else if(score>=49 && score>=33){
+    console.log("d")
+ }else{
+    console.log("fail")
+ }
 
 
 
 
 
+ for(let i=1;i<=10;i++){
+    console.log(i)
+ }
+
+
+ for(let i = 2;i<=20;i+=2){
+    console.log("even number ",i)
+ }
+
+ let i = 1;
+ while( i<=19){
+    i+=2;
+    console.log(i)
+ }
+
+ 
